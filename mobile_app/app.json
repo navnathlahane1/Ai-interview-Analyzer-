@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "AI Interview Analyzer",
+    "slug": "ai-interview-analyzer-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.ai.interviewanalyzer",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "INTERNET"
+      ],
+      "versionCode": 1
+    }
+  }
+}

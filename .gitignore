@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+build/
+/.parcel-cache/
+
+# Upload artifacts
+backend/uploads/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
